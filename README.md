@@ -7,17 +7,17 @@
 ## Где и что менять (шпаргалка для не-программиста)
 
 1. **Где заменить логотип:**
-   Положите ваш оригинальный файл логотипа в `public/images/logo.png` (не перерисовывая и не меняя цвета). При необходимости обновите иконку вкладки `public/favicon.ico`.
+   Оригинальный логотип AsiaBox находится в `public/images/logo.png` (и иконка вкладки в `public/favicon.ico`). При замене сохраняйте пропорции и цвета логотипа.
 2. **Где заменить изображение главного экрана:**
-   Загрузите файл в `public/images/hero-image.png`. Пока файл не загружен, на главном экране отображается фирменная композиция в цветах AsiaBox.
+   Файл находится в `public/images/hero-image.png`. Вы можете заменить его на собственное фото в том же формате, сохранив имя файла.
 3. **Где заменить изображение блока «О компании»:**
-   Загрузите файл в `public/images/about-image.png`. Пока файл не загружен, отображается аккуратная карточка раздела.
+   Файл находится в `public/images/about-image.png`.
 4. **Где заменить изображение приложения:**
-   Загрузите файл в `public/images/app-image.png`. Пока файл не загружен, отображается макет интерфейса приложения.
+   Файл находится в `public/images/app-image.png`.
 5. **Где изменить номер телефона:**
-   Откройте `src/data/company.js` и отредактируйте поля `phoneDisplay` (например, `'+996 551 949 194'`) и `phoneHref` (например, `'tel:+996551949194'`).
+   Откройте `src/data/company.js` и отредактируйте поля `phoneDisplay` (`'+996 551 949 194'`) и `phoneHref` (`'tel:+996551949194'`).
 6. **Где изменить WhatsApp:**
-   Откройте `src/data/company.js` и обновите поле `whatsappUrl` (например, `'https://wa.me/996551949194'`). Номера WhatsApp отдельных филиалов находятся в `src/data/branches.js` (поле `whatsapp`).
+   Откройте `src/data/company.js` и обновите поле `whatsappUrl` (`'https://wa.me/996551949194'`). Номера WhatsApp отдельных филиалов находятся в `src/data/branches.js` (поле `whatsapp`).
 7. **Где изменить email:**
    Откройте `src/data/company.js` и измените поля `email` (`'asiaboxkg@gmail.com'`) и `emailHref` (`'mailto:asiaboxkg@gmail.com'`).
 8. **Где изменить адреса филиалов:**
@@ -25,7 +25,7 @@
 9. **Где изменить ссылки 2GIS:**
    Откройте `src/data/branches.js`, найдите нужный филиал и обновите его поле `mapUrl` на нужную ссылку точки в 2GIS.
 10. **Где изменить тарифы:**
-    Откройте `src/data/tariffs.js` и добавьте/отредактируйте объекты тарифов в массиве `tariffs` (`name`, `pricePerKg`, `minWeight`, `conditions`, `description`). Пока массив пуст, показывается нейтральный текст: *«Актуальные тарифы уточняйте у наших менеджеров.»*
+    Откройте `src/data/tariffs.js` и добавьте/отредактируйте объекты тарифов в массиве `tariffs` (`name`, `pricePerKg`, `minWeight`, `conditions`, `description`). По умолчанию указан тариф **3 $ за 1 кг** на мелкие посылки.
 11. **Где добавить новый филиал:**
     Откройте `src/data/branches.js` и добавьте новый объект в массив `branches` с полями `id`, `name`, `address`, `whatsapp`, `mapUrl` (и при необходимости `image`). Карточка на странице появится автоматически без правок вёрстки.
 12. **Где добавить ссылки App Store и Google Play:**
@@ -49,7 +49,6 @@
    ```bash
    npm run build
    ```
-   Примечание: фактический запуск `npm run build` ещё не производился, поэтому перед или во время публикации убедитесь, что сборка в папку `dist/` проходит без ошибок.
 
 ---
 
@@ -60,14 +59,10 @@
    ```bash
    git init
    git add .
-   git commit -m "Initial commit: AsiaBox landing page"
+   git commit -m "Update: AsiaBox website with logo, images, tariff and steps"
    git branch -M main
-   git remote add origin https://github.com/<ВАШ_ЛОГИН>/<ВАШ_РЕПОЗИТОРИЙ>.git
-   git push -u origin main
-   ```
-   Для вашего созданного репозитория команда подключения удалённого репозитория выглядит так:
-   ```bash
    git remote add origin https://github.com/asiabox-bot/asiabox-website.git
+   git push -u origin main
    ```
 
 ---
