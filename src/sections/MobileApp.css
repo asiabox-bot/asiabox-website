@@ -1,0 +1,127 @@
+.mobile-app__grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.mobile-app__content {
+  min-width: 0;
+}
+
+.mobile-app__text {
+  font-size: 16px;
+  color: var(--color-ink-muted);
+  margin-bottom: 24px;
+  max-width: 560px;
+}
+
+.mobile-app__stores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.mobile-app__pending {
+  display: inline-block;
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-sand);
+  border: 1.5px solid var(--color-border-strong);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.mobile-app__visual {
+  min-width: 0;
+}
+
+.mobile-app__frame {
+  border-radius: var(--radius-lg);
+  padding: 14px;
+  background-color: var(--color-sand);
+  border: 2px solid var(--color-border-strong);
+  box-shadow: var(--shadow-md);
+}
+
+.mobile-app__img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+}
+
+.mobile-app__phone-mockup {
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-md);
+  background: linear-gradient(155deg, var(--color-milk-light) 0%, var(--color-milk) 100%);
+  border: 1.5px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.phone-device {
+  width: 220px;
+  max-width: 100%;
+  background-color: var(--color-ink);
+  border-radius: 26px;
+  padding: 10px;
+  box-shadow: var(--shadow-md);
+}
+
+.phone-device__screen {
+  background-color: var(--color-milk-light);
+  border-radius: 18px;
+  padding: 16px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.phone-device__brand {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-red);
+}
+
+.phone-device__card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.phone-device__status {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-red);
+}
+
+@media (max-width: 960px) {
+  .mobile-app__grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .mobile-app__visual {
+    max-width: 520px;
+    width: 100%;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 520px) {
+  .mobile-app__stores {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

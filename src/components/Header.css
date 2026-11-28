@@ -1,0 +1,220 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  height: var(--header-height);
+  background-color: rgba(249, 235, 208, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1.5px solid var(--color-border);
+}
+
+.site-header__inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  flex-shrink: 1;
+}
+
+.brand-logo__img {
+  height: 44px;
+  width: auto;
+  max-width: 140px;
+  object-fit: contain;
+}
+
+.brand-logo__fallback {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-red);
+  color: var(--color-milk-light);
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  border: 1px solid rgba(32, 31, 27, 0.14);
+  white-space: nowrap;
+}
+
+.nav-desktop {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-width: 0;
+}
+
+.nav-desktop__list {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 18px;
+}
+
+.nav-desktop__link {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-ink);
+  padding: 6px 2px;
+  position: relative;
+  transition: color var(--transition-fast);
+  white-space: nowrap;
+}
+
+.nav-desktop__link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--color-red);
+  transition: width var(--transition-fast);
+}
+
+.nav-desktop__link:hover,
+.nav-desktop__link:focus-visible {
+  color: var(--color-red);
+}
+
+.nav-desktop__link:hover::after,
+.nav-desktop__link:focus-visible::after {
+  width: 100%;
+}
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.burger-btn {
+  display: none;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--color-border-strong);
+  background-color: var(--color-milk-light);
+  color: var(--color-ink);
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.burger-btn:hover {
+  background-color: var(--color-sand);
+}
+
+.burger-btn:active {
+  transform: translateY(1px);
+}
+
+/* Мобильное меню */
+.mobile-drawer {
+  position: fixed;
+  top: var(--header-height);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 99;
+  background-color: rgba(32, 31, 27, 0.45);
+  display: none;
+  overflow-y: auto;
+}
+
+.mobile-drawer--open {
+  display: block;
+}
+
+.mobile-drawer__panel {
+  background-color: var(--color-milk);
+  border-bottom: 2px solid var(--color-border-strong);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: var(--shadow-md);
+}
+
+.mobile-drawer__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mobile-drawer__link {
+  display: block;
+  padding: 11px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-ink);
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.mobile-drawer__link:hover,
+.mobile-drawer__link:focus-visible {
+  background-color: var(--color-sand);
+  color: var(--color-red);
+}
+
+@media (max-width: 1024px) {
+  .nav-desktop__list {
+    gap: 12px;
+  }
+
+  .nav-desktop__link {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 880px) {
+  .nav-desktop {
+    display: none;
+  }
+
+  .header-controls .btn {
+    display: none;
+  }
+
+  .burger-btn {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 375px) {
+  .site-header__inner {
+    gap: 8px;
+  }
+
+  .brand-logo__img {
+    height: 38px;
+    max-width: 118px;
+  }
+
+  .brand-logo__fallback {
+    padding: 5px 10px;
+    font-size: 17px;
+  }
+
+  .burger-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .mobile-drawer__panel {
+    padding: 14px;
+  }
+}

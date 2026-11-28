@@ -1,0 +1,79 @@
+.tariffs__empty-card {
+  background-color: var(--color-white);
+  border: 1.5px solid var(--color-border-strong);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.tariffs__empty-text {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.tariffs__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.tariff-card {
+  background-color: var(--color-white);
+  border: 1.5px solid var(--color-border);
+  border-top: 4px solid var(--color-red);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.tariff-card__name {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--color-ink);
+}
+
+.tariff-card__price {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-red);
+}
+
+.tariff-card__meta {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.tariff-card__desc {
+  font-size: 14.5px;
+  color: var(--color-ink-muted);
+}
+
+.tariffs__footer-cta {
+  display: flex;
+  justify-content: flex-start;
+}
+
+@media (max-width: 600px) {
+  .tariffs__empty-card {
+    padding: 22px 18px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .tariffs__footer-cta .btn {
+    width: 100%;
+  }
+}
